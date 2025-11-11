@@ -1,0 +1,27 @@
+{
+    "cSpell.words": ["timesteps"],
+    "python.defaultInterpreterPath": "",
+    "python.condaPath": "",
+    "python.venvFolders": [],
+    "python.autoDetect": false, 
+    "python.envFile": "",
+    "[src/main.py]": {
+        "python.defaultInterpreterPath": "${workspaceFolder}/python/python.exe"
+    },
+    "[src/scripts/solo_speech.py]": {
+        "python.defaultInterpreterPath": "${workspaceFolder}/python/python.exe"
+    },
+    "[src/scripts/nemo_asr.py]": {
+        "python.defaultInterpreterPath": "${workspaceFolder}/python3.11/python.exe"
+    },
+    "[src/scripts/clear_voice.py]": {
+        "python.defaultInterpreterPath": "${workspaceFolder}/python3.11/python.exe"
+    },
+    "python-envs.pythonProjects": [],
+    "python-envs.defaultEnvManager": "ms-python.python:system",
+    "python-envs.defaultPackageManager": "ms-python.python:pip",
+    "python.analysis.extraPaths": [
+        "./python3.11/Lib/site-packages",
+        "./ClearerVoice-Studio-main/clearvoice"
+    ]
+}

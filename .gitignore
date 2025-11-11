@@ -1,0 +1,11 @@
+ffmpeg/
+hf_cache/
+input/
+output/
+soloSpeech/
+python/
+python3.11/
+ClearerVoice-Studio-main/
+soloSpeech/
+checkpoints/
+src/
