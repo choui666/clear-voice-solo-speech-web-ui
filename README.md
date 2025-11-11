@@ -34,9 +34,11 @@
 试用服务用的作者自己电脑，为了过滤真实需求用户，需要先在淘宝1元购买体验链接
 [点我试用](https://item.taobao.com/item.htm?ft=t&id=981572625957&spm=a21dvs.23580594.0.0.621e2c1bSk8N3d)
 ###  完整版下载
-完整版本包含python环境，ffmpeg, 大模型，总共7G，纯本地运行软件
-- [百度云盘](https://pan.baidu.com/s/1N48imF2fP6uyv6KRapGBHQ?pwd=a86u)
-- [夸克网盘](https://pan.quark.cn/s/fa03ee2559a9?pwd=djwD)
+完整版本包含python环境，ffmpeg, 大模型，总共15G，纯本地运行软件
+- [百度云盘](https://pan.baidu.com/s/1FCivTMXm_eu1jAXgYwgFsQ?pwd=4u4k)
+- [夸克网盘](https://pan.quark.cn/s/6d8b91e514cc?pwd=32HT)
+
+只需下载其中 ``clear-voice-solo-speech.zip``
   
 ###  token获取
 软件为了防止恶意倒卖，设计了token加密，购买后可终身使用，并提供全程技术支持，确保能正确运行
